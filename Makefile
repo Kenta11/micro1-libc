@@ -13,7 +13,7 @@ all: $(OBJECTS)
 build/lib:
 	mkdir -p $@
 
-build/lib/%.s: lib/%.c lib/heap.h $(wildcard include/*.h) | build/lib
+build/lib/%.s: lib/%.c $(wildcard include/*.h) | build/lib
 	$(M1CC) -S -Iinclude -o $@ $<
 
 build/lib/%.s: lib/%.s | build/lib

@@ -16,11 +16,10 @@ This needs `m1cc` in `PATH`. Use the same `PREFIX` as the compiler.
 | Header     | Functions                                            |
 | ---------- | ---------------------------------------------------- |
 | `stdio.h`  | `putchar`, `getchar`, `puts`, `printf`               |
-| `stdlib.h` | `exit`, `malloc`, `calloc`, `realloc`, `free`        |
+| `stdlib.h` | `exit`                                               |
 | `string.h` | `strlen`, `strcmp`, `strcpy`, `memcpy`, `memset`     |
 
 `printf` supports `%d %u %x %c %s %%`, the `l` modifier, a field width and the `0` flag.
-`malloc` keeps 1024 words free below the stack pointer.
 
 `crt0.s`, `putchar.s`, `getchar.s` and `exit.s` are for running without an operating system.
 They use the line printer and the card reader.
