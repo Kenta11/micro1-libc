@@ -15,6 +15,7 @@ This needs `m1cc` in `PATH`. Use the same `PREFIX` as the compiler.
 
 | Header     | Functions                                            |
 | ---------- | ---------------------------------------------------- |
+| `ctype.h`  | `isalnum`, `isalpha`, `isdigit`, `islower`, `isspace`, `isupper`, `isxdigit`, `tolower`, `toupper` |
 | `stdio.h`  | `putchar`, `getchar`, `puts`, `printf`               |
 | `stdlib.h` | `exit`                                               |
 | `string.h` | `strlen`, `strcmp`, `strcpy`, `memcpy`, `memset`     |
